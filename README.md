@@ -1,12 +1,10 @@
-# 📖 Dictionary – Từ điển Tiếng Anh CLI
+# 📖 Từ Điển Cá Nhân – CLI
 
-A simple command-line dictionary application written in **Python**. The program lets you manage your own personal vocabulary list directly in the terminal — add, look up, update, and delete words with ease.
-
-> ✍️ Giao diện hoàn toàn bằng **Tiếng Việt** — phù hợp cho người học tiếng Anh muốn tự xây dựng từ điển cá nhân.
+Ứng dụng từ điển đơn giản chạy trên **dòng lệnh (terminal)**, viết bằng **Python**. Cho phép bạn tự xây dựng và quản lý từ điển cá nhân của mình.
 
 ---
 
-## ✨ Features
+## ✨ Tính năng
 
 | # | Chức năng |
 |---|-----------|
@@ -21,25 +19,24 @@ A simple command-line dictionary application written in **Python**. The program 
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Hướng dẫn sử dụng
 
-### Prerequisites
+### Yêu cầu
 
-- Python **3.x** installed on your machine.
+- Python **3.x**
 
-### Run the application
+### Chạy chương trình
 
 ```bash
 python main.py
 ```
 
-### Example usage
+### Ví dụ
 
 ```
 ==== MENU====
 Chọn các lựa chọn bên dưới
 1: Thêm từ vựng + nghĩa của nó vào từ điển
-2: Tra cứu nghĩa của 1 từ vựng
 ...
 Nhập lựa chọn của bạn: 1
 Nhập từ vựng muốn thêm: apple
@@ -49,30 +46,23 @@ Nhập nghĩa của từ vựng: quả táo
 
 ---
 
-## 🗂️ Project Structure
+## 🗂️ Cấu trúc dự án
 
 ```
 Dictionary/
-├── main.py       # Main application file
-└── README.md     # Project documentation
+├── main.py       # File chương trình chính
+└── README.md     # Tài liệu hướng dẫn
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## 📌 Lưu ý
 
-- **Language**: Python 3
-- **Data structure**: Python `dict` (in-memory storage)
-
----
-
-## 📌 Notes
-
-- Dữ liệu từ điển được lưu **trong bộ nhớ** (RAM) và sẽ bị mất khi thoát chương trình.
+- Dữ liệu được lưu **trong bộ nhớ RAM**, sẽ bị mất khi thoát chương trình.
 - Có thể mở rộng thêm tính năng lưu file (JSON/CSV) để giữ dữ liệu lâu dài.
 
 ---
 
-## 📄 License
+## 📄 Giấy phép
 
-This project is open source and available under the [MIT License](LICENSE).
+Dự án mã nguồn mở theo giấy phép [MIT](LICENSE).
