@@ -1,10 +1,10 @@
-# 📖 Từ Điển Cá Nhân – CLI
+# 📖 Từ Điển Cá Nhân – CLI ✅
 
-Ứng dụng từ điển đơn giản chạy trên **dòng lệnh (terminal)**, viết bằng **Python**. Cho phép bạn tự xây dựng và quản lý từ điển cá nhân của mình.
+## 1. Tên dự án
+**Từ Điển Cá Nhân – CLI**
 
----
-
-## ✨ Tính năng
+## 2. Ứng dụng dự án
+Đây là ứng dụng từ điển đơn giản chạy trên **dòng lệnh (terminal)**, cho phép người dùng tự xây dựng và quản lý từ điển cá nhân của riêng mình. Ứng dụng hỗ trợ các chức năng sau:
 
 | # | Chức năng |
 |---|-----------|
@@ -17,16 +17,24 @@
 | 7 | In toàn bộ từ điển theo cấu trúc `TỪ VỰNG : Ý NGHĨA` |
 | 8 | Thoát chương trình |
 
----
+## 3. Công nghệ
+- Ngôn ngữ lập trình: **Python 3.x**
+- Giao diện: Command Line Interface (CLI)
+- Không yêu cầu thư viện ngoài (chỉ dùng thư viện chuẩn của Python)
 
-## 🚀 Hướng dẫn sử dụng
+## 4. Hướng dẫn sử dụng
 
 ### Yêu cầu
+- Đã cài đặt **Python 3.x** trên máy
 
-- Python **3.x**
+### Các bước chạy chương trình
+1. Clone hoặc tải project về máy
+2. Mở terminal tại thư mục chứa project
+3. Chạy lệnh:
+   ```bash
+   python main.py
+   ```
+4. Làm theo hướng dẫn hiển thị trên màn hình để chọn chức năng (thêm từ, tra cứu, cập nhật, xóa, v.v.)
 
-### Chạy chương trình
-
-```bash
-python main.py
-```
+## 5. Tác giả
+- ath353
